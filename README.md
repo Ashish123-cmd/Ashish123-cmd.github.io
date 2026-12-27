@@ -1,5 +1,7 @@
 # Ashish Ranjan — Portfolio
 
+**Live: [ashish123-cmd.github.io](https://ashish123-cmd.github.io/)**
+
 A fast, dependency-free, single-page portfolio for **Ashish Ranjan** — Full Stack Engineer (Java · Go · React).
 Built with plain HTML, CSS and vanilla JS: no build step, no framework, no external requests except the links you choose to click.
 
@@ -24,12 +26,23 @@ npx serve .          # or: npx http-server .
 
 ## Deploy
 
-**Cloudflare Pages** (matches your EnginOps setup): create a Pages project from this folder/repo,
-build command empty, output directory `/`.
+**GitHub Pages (current host)** — the site is served from the
+[`Ashish123-cmd.github.io`](https://github.com/Ashish123-cmd/Ashish123-cmd.github.io) repo on `main` / root,
+so a plain push publishes it:
 
-**GitHub Pages**: push the folder to a repo, then Settings → Pages → deploy from branch → `/ (root)`.
+```powershell
+git add -A
+git commit -m "Update portfolio"
+git push
+```
 
-**Vercel / Netlify**: import the repo, framework preset "Other", no build command.
+GitHub rebuilds in ~30–60 s. `.nojekyll` keeps Jekyll out of the way.
+
+**Vercel (optional)** — `vercel.json` is kept for this: import the repo with framework preset "Other",
+no build command, output directory `/`. Or run `npx vercel --prod` from this folder after `npx vercel login`.
+If you deploy to Vercel, update the `canonical`, `og:url`, `og:image` and `twitter:image` URLs in `index.html`.
+
+**Cloudflare Pages / Netlify** — also fine: build command empty, output directory `/`.
 
 ## Regenerate resume.pdf
 
