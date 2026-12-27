@@ -12,3 +12,4 @@ check-*.png
 _*.mjs
 log-*.txt
 dom-dump.html
+live-*.png
