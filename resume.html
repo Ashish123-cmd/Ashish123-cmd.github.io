@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ashish Ranjan — Résumé (Full Stack Engineer)</title>
+<meta name="description" content="Résumé of Ashish Ranjan — Full Stack Engineer (Java, Go, Spring Boot, React, AI/LLM)." />
+<meta name="robots" content="index,follow" />
+<style>
+:root{--ink:#101319;--muted:#5b6472;--rule:#d9dee6;--accent:#1f4fd8}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:#eef1f5;color:var(--ink);font:13.5px/1.45 "Segoe UI",Arial,Helvetica,sans-serif}
+.page{width:210mm;min-height:297mm;margin:28px auto;background:#fff;padding:13mm 14mm 12mm;
+  box-shadow:0 12px 44px rgba(16,19,25,.16)}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* toolbar (screen only) */
+.bar{position:fixed;top:14px;right:14px;display:flex;gap:8px;z-index:5}
+.bar a,.bar button{font:inherit;font-size:12.5px;font-weight:600;padding:8px 12px;border-radius:8px;
+  border:1px solid #c9d0db;background:#fff;color:#101319;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.bar button{background:#1f4fd8;border-color:#1f4fd8;color:#fff}
+
+header.head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px 24px;
+  flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:8px}
+h1{font-size:25px;margin:0;letter-spacing:-.01em}
+.role{color:var(--accent);font-weight:600;margin:2px 0 0;font-size:13.5px}
+.contact{font-size:11.6px;color:var(--muted);text-align:right;line-height:1.5}
+.contact a{color:var(--muted);overflow-wrap:anywhere}
+
+h2{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--accent);
+  border-bottom:1px solid var(--rule);padding-bottom:3px;margin:9px 0 6px}
+p{margin:0 0 5px}
+ul{margin:4px 0 0;padding-left:16px}
+li{margin:1.5px 0}
+b,strong{font-weight:600}
+.row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.row .org{font-weight:600}
+.row .when{color:var(--muted);font-size:12px;white-space:nowrap}
+.job{break-inside:avoid;margin-bottom:6px}
+.job .sub{color:var(--muted);font-size:11.8px;margin:0 0 1px}
+.tech{color:var(--muted)}
+.proj{break-inside:avoid;margin-bottom:4px}
+.skills{display:grid;grid-template-columns:100px 1fr;gap:1px 10px;font-size:12.4px}
+.skills dt{color:var(--muted);font-weight:600}
+.skills dd{margin:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
+
+/* print */
+@page{size:A4;margin:10mm 11mm}
+@media print{
+  body{background:#fff;font-size:12.6px;line-height:1.38}
+  .page{width:auto;min-height:0;margin:0;padding:0;box-shadow:none}
+  .bar{display:none}
+  a{color:var(--ink)}
+  h2{color:#101319}
+  .role{color:#101319}
+}
+@media screen and (max-width:820px){
+  .page{width:auto;margin:0;padding:16px;min-height:0;box-shadow:none}
+  .contact{text-align:left}
+  .two{grid-template-columns:1fr}
+  .bar{position:static;padding:10px 14px 0;justify-content:flex-end}
+}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a href="index.html">← Portfolio</a>
+  <button type="button" onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<div class="page">
+  <header class="head">
+    <div>
+      <h1>Ashish Ranjan</h1>
+      <p class="role">Full Stack Engineer · Java · Go · Spring Boot · React</p>
+    </div>
+    <div class="contact">
+      Bengaluru, India · +91 76548 47076<br />
+      <a href="mailto:ashishranjanmmdslkr@gmail.com">ashishranjanmmdslkr@gmail.com</a><br />
+      <a href="https://github.com/Ashish123-cmd">github.com/Ashish123-cmd</a><br />
+      <a href="https://www.linkedin.com/in/ashish-ranjan-8825571a7/">linkedin.com/in/ashish-ranjan-8825571a7</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p>Full stack engineer with 3+ years in production: Spring Boot microservices, Go services and
+      React microfrontends, plus AI features on OpenAI, RAG and vector search. Cut a critical API
+      from 10s to 1s (90%) and migrated the production Dashboard service from Java to Go.</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="job">
+      <div class="row">
+        <span class="org">NimbleWork — Full Stack Developer</span>
+        <span class="when">Jul 2023 – Present · Bengaluru</span>
+      </div>
+      <p class="sub">Agile/Scrum team · 4 concurrent workstreams · 3,000+ commits</p>
+      <ul>
+        <li>Owned end-to-end feature delivery, customer defect resolution and production fixes across
+          four concurrent workstreams.</li>
+        <li>Migrated the production <b>Dashboard service from Java to Go (Golang)</b> microservices.</li>
+        <li>Engineered <b>React microfrontends</b> for SwiftKanban, including an Inbox experience for
+          assigned cards and their workflow statuses.</li>
+        <li>Migrated a production microservice from <b>Java 17 to Java 21</b> — dependency updates,
+          build compatibility and runtime validation.</li>
+        <li>Redesigned SQL and an API to cut critical latency <b>from 10s to 1s (90%)</b>; fixed a
+          production <b>CPU spike</b> in custom-field fetching during card operations.</li>
+        <li>Integrated <b>OpenAI APIs</b> for description generation, comment summarisation and
+          sentiment analysis; automated OpenAPI docs and Jenkins release operations.</li>
+        <li>Monitored with <b>Grafana</b>, analysed Sahi/Selenium failures and drove Veracode
+          security remediation.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Selected projects</h2>
+    <div class="proj"><b>SwitchMate</b> — AI job matching: RAG pipeline (parse → embed → vector
+      search → LLM extraction) on Spring Boot 3.5 / Java 21 + React/TypeScript.
+      <span class="tech">React, TypeScript, Spring Boot, PostgreSQL, OpenAI</span></div>
+    <div class="proj"><b>SlotMind</b> — appointment re-scheduling engine built spec-first (BDD
+      scenarios, ADRs in repo), deterministic test harness and full per-appointment audit trail.
+      <span class="tech">Spring Boot 3.5, Java 17, React 19, H2</span></div>
+    <div class="proj"><b>JEE College Predictor</b> — ranks realistic colleges from rank, category and
+      cut-off data, with an OpenAI counselling assistant. Live on Vercel.
+      <span class="tech">React, Spring Boot, MongoDB</span></div>
+    <div class="proj"><b>3D ULPIN</b> (SIH 2026) — browser-based 3D property mapping with topology
+      checks, audit history and human validation before IDs are issued.
+      <span class="tech">Spring Boot, React, Docker, PostgreSQL</span></div>
+    <div class="proj"><b>EnginOps</b> — multi-tenant Scrum board: React 19 + Spring Boot 4 with
+      organization-scoped JWT auth, card keys issued under row locks, live on Cloudflare Pages,
+      Render and Neon. <span class="tech">React, Vite, @dnd-kit, Spring Boot 4, JWT, PostgreSQL</span></div>
+    <div class="proj"><b>Tenant Ledger</b> — tenant-scoped, append-only money API: audited reversals
+      instead of edits, CSV import, per-currency balances.
+      <span class="tech">Python, FastAPI, SQLAlchemy</span></div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd>Java, Go, JavaScript, TypeScript, SQL, Python</dd>
+      <dt>Frontend</dt><dd>React.js, Next.js, HTML5, CSS3, Microfrontends</dd>
+      <dt>Backend</dt><dd>Spring Boot, Node.js, Express.js, Microservices, REST, GraphQL</dd>
+      <dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, ClickHouse, Redis, Vector DBs, Kafka, AWS SQS/SNS</dd>
+      <dt>AI / GenAI</dt><dd>OpenAI APIs, LLM integration, RAG, Prompt engineering</dd>
+      <dt>Cloud / DevOps</dt><dd>AWS, Docker, Kubernetes, Jenkins, CI/CD, Git, OAuth2, JWT</dd>
+      <dt>Testing</dt><dd>JUnit, Mockito, Jest, Selenium, Sahi, Grafana, Veracode</dd>
+    </dl>
+  </section>
+
+  <div class="two">
+    <section>
+      <h2>Education</h2>
+      <div class="row"><span class="org">B.Tech, ECE</span><span class="when">2019 – 2023</span></div>
+      <p class="sub">Indian Institute of Engineering Science and Technology (IIEST), Shibpur ·
+        CGPA 8.29 / 10</p>
+    </section>
+    <section>
+      <h2>Achievements</h2>
+      <ul>
+        <li>Ranked <b>565</b> of 150,000+ — TCS CodeVita S10.</li>
+        <li><b>“Exceeding Expectations”</b> rating at NimbleWork.</li>
+        <li>Smart India Hackathon 2026 — ThirdDimension.</li>
+      </ul>
+    </section>
+  </div>
+</div>
+</body>
+</html>
+

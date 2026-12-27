@@ -1,0 +1,14 @@
+# Vercel
+.vercel
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local scratches (screenshots, probe scripts, logs)
+preview-*.png
+check-*.png
+_*.mjs
+log-*.txt
+dom-dump.html
